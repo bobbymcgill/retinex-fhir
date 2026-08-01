@@ -1,0 +1,33 @@
+{
+    "resourceType": "Patient",
+    "name": [
+        {
+            "use": "official",
+            "family": "Doe",
+            "given": [
+                "John"
+            ]
+        }
+    ],
+    "gender": "male",
+    "birthDate": "1980-01-01",
+    "id": "12345",
+    "identifier": [
+        {
+            "system": "http://bobmcgillonline.com",
+            "value": "12345"
+        }
+    ],
+    "address": [
+        {
+            "use": "home",
+            "line": [
+                "123 Main St"
+            ],
+            "city": "Anytown",
+            "state": "CA",
+            "postalCode": "12345",
+            "country": "USA"
+        }
+    ]
+}
